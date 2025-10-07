@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "HarmonyOS 身份验证器应用"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "基于 TOTP 的双因素身份验证器"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "身份验证器"
+    },
+    {
+      "name": "camera_permission_reason",
+      "value": "需要使用相机扫描二维码添加账户"
+    }
+  ]
+}
