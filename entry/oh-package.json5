@@ -5,6 +5,10 @@
   "main": "",
   "author": "",
   "license": "",
-  "dependencies": {}
+  "dependencies": {
+    // 注意：以下依赖可能需要根据实际 HarmonyOS 版本调整
+    // "@ohos/scankit": "latest",  // 如果可用，取消注释
+    // "@ohos/scan": "latest"      // 如果可用，取消注释
+  }
 }
 
